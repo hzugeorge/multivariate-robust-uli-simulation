@@ -1,0 +1,13 @@
+﻿Pair_Group,Var_1,Var_2,N,r,p
+Mode1_CCF_dprime_FirstStage_Ali,CCF_ali_con_d,CCF_ali_inc_d,480,0.49418975128340603,2.781333422512122e-32
+Mode1_CCF_dprime_FirstStage_Mis,CCF_mis_con_d,CCF_mis_inc_d,480,0.6590741538562394,6.710093341084895e-67
+Mode1_CCF_dprime_SecondStage,CCF_ali_score_d,CCF_mis_score_d,480,0.32052799861773495,3.983169006931036e-13
+Mode2_CCF_rawRT_FirstStage_Ali,CCF_ali_con_rt,CCF_ali_inc_rt,480,0.5118430605174601,5.204309820379425e-35
+Mode2_CCF_rawRT_FirstStage_Mis,CCF_mis_con_rt,CCF_mis_inc_rt,480,0.554080597853334,2.519703295564918e-42
+Mode2_CCF_rawRT_SecondStage,CCF_ali_HE_rt,CCF_mis_HE_rt,480,0.2778984453737429,4.567109890297474e-10
+Mode3_CCF_logRT_FirstStage_Ali,CCF_ali_con_logrt,CCF_ali_inc_logrt,480,0.9311512864128573,3.251783441416743e-290
+Mode3_CCF_logRT_FirstStage_Mis,CCF_mis_con_logrt,CCF_mis_inc_logrt,480,0.9514906997725353,0.0
+Mode3_CCF_logRT_SecondStage,CCF_ali_HE_logrt,CCF_mis_HE_logrt,480,0.08229844091723915,0.07162416104878731
+Mode4_SCF_same_acc,SCF_ali_same_acc,SCF_mis_same_acc,480,0.7464725214010263,1.3599354721305635e-98
+Mode5_SCF_same_rt,SCF_ali_same_rt,SCF_mis_same_rt,480,0.7186748897733001,6.165084427817265e-87
+Mode6_SCF_same_logRT,SCF_ali_same_logrt,SCF_mis_same_logrt,480,0.9217098488803955,1.2715500156726975e-267
