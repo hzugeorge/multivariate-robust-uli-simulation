@@ -184,4 +184,4 @@ Jin, H., Hayward, W. G., & Cheung, O. S. (2024). Two faces of holistic face proc
 
 The analysis code is released under the MIT License (see `LICENSE`).
 
-Contact: C.-C. Wang, *[add e-mail]*.
+Contact: C.-C. Wang (corresponding author; see the paper for contact details). Questions about the code can also be raised as GitHub Issues.
