@@ -2,7 +2,7 @@
 
 Code and result tables for the paper
 
-> Wang, C.-C. (in press). Why does regression rarely help? Reliability boundaries in the composite face task. *Attention, Perception, & Psychophysics*. *[Add year and DOI once assigned.]*
+> 
 
 The study compares the reliability of residual scores (ρres, also written ρ(U)) with that of difference scores (ρdif, also written ρ(D)).
 
